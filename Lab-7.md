@@ -4,7 +4,7 @@ For more information, see the Lab 5 page:
 
 https://github.com/beauxq/CS5551Labs/wiki/Lab-5
 
-The version of the application uses a Cordova plugin to display information about the device running the application.
+This version of the application uses a Cordova plugin to display information about the device running the application.
 
 ![](https://github.com/beauxq/CS5551Labs/blob/master/Lab7/Documentation/lab7_android_with_cordova.png)
 
