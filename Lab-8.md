@@ -4,7 +4,7 @@ Here is one REST service showing the response JSON object:
 
 ![](https://github.com/beauxq/CS5551Labs/blob/master/Lab8/Documentation/lab8_time_service_json.png)
 
-The other REST service takes a parameter and give the frequency of a given musical note.
+The other REST service takes a parameter and gives the frequency of a given musical note.
 
 Here is this REST service with its response JSON object:
 
