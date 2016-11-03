@@ -21,3 +21,7 @@ The user also sees their own profile information and has the opportunity to upda
 This demonstrates the "update" and "delete" interfaces of CRUD:
 
 ![](https://github.com/beauxq/CS5551Labs/blob/master/Lab10/Documentation/lab10_home.png)
+
+I have deployed this web application to this server:
+
+[Lab 10](http://136.63.18.225:8081/)
