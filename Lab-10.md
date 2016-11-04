@@ -22,6 +22,8 @@ This demonstrates the "update" and "delete" interfaces of CRUD:
 
 ![](https://github.com/beauxq/CS5551Labs/blob/master/Lab10/Documentation/lab10_home.png)
 
-I have deployed this web application to this server:
+I have deployed this web application to these servers:
 
-[Lab 10](http://136.63.18.225:8081/)
+[Amazon AWS](http://default-environment.n24khg5ynd.us-west-2.elasticbeanstalk.com/)
+
+[Other](http://136.63.18.225:8081/)
